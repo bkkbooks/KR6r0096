@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6r0096/v1
 canonical_location: https://kanripo.org/bkk/KR6r0096/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 枯崖漫錄
   identifiers:
@@ -21,15 +21,15 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0096_000.yaml, hash: 'sha256:cfa545144cb3f72367e9b1508e427258df6f15760c72ff612a1ad3d4bc25365d'}
-  - {seq: 1, filename: KR6r0096_001.yaml, hash: 'sha256:12e8b3a28f6a53817a8222ec2d2dfdb2829f9255cf593d01fac658c5429c5626'}
-  - {seq: 2, filename: KR6r0096_002.yaml, hash: 'sha256:578cac2268327e6082ff1ca6b3c204c515b2a18e7b659826b64bbcebb580daa8'}
-  - {seq: 3, filename: KR6r0096_003.yaml, hash: 'sha256:bf39418969c19c5314d8140c9a220e4c7dd90a0deb2f118b9373173adc879858'}
+  - {seq: 0, filename: KR6r0096_000.yaml, hash: 'sha256:3373a47692ff414392e89f6e0d12253afee0e2732c9059fdb65b0c4906df7ed5'}
+  - {seq: 1, filename: KR6r0096_001.yaml, hash: 'sha256:dc4feaaef885885768d55534984c8cd012e9a2b64e3265fc8b691a778e7112f3'}
+  - {seq: 2, filename: KR6r0096_002.yaml, hash: 'sha256:cb261da9a8f395494b9cce2e78a1136f41bf5c20800b6b252a53f3de756dc26b'}
+  - {seq: 3, filename: KR6r0096_003.yaml, hash: 'sha256:0d94c6e1b0118c3da2d6e90668d84447affd6cdfb8202a34e29f12d392cedfb1'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0096_000.markers.yaml, hash: 'sha256:5bbd4a77f9573363b05932b654b144b343f8902d3c072de825d0a129e16636cd'}
-  - {seq: 1, role: markers, filename: assets/KR6r0096_001.markers.yaml, hash: 'sha256:1baefe4c0e60e119205f11906eb2ba77f0a2a3cf57b1e204cca128ea5ba8ca61'}
-  - {seq: 2, role: markers, filename: assets/KR6r0096_002.markers.yaml, hash: 'sha256:b736a582d25480ea99bce56c0824f7e84db9d80a0a7ba3f81f1bfd83f340dfcd'}
-  - {seq: 3, role: markers, filename: assets/KR6r0096_003.markers.yaml, hash: 'sha256:e194fd8436af2618a1e4993c52c319fb874493a87cc17090d4d5ae0a03e7354c'}
+  - {seq: 0, role: markers, filename: assets/KR6r0096_000.markers.yaml, hash: 'sha256:9291872989c64a9a71df89f02c6a9cae30e5e496ac24026711267b98c7d6dcb7'}
+  - {seq: 1, role: markers, filename: assets/KR6r0096_001.markers.yaml, hash: 'sha256:3b90a879f44537bba7ecaf1faa4d6ce9a0c894c1b14fc1082095c2566fc7fd94'}
+  - {seq: 2, role: markers, filename: assets/KR6r0096_002.markers.yaml, hash: 'sha256:8daa7a7e08712843762c2ff876e9a39c3f912450838fbe3d67cd9ed67c1878a9'}
+  - {seq: 3, role: markers, filename: assets/KR6r0096_003.markers.yaml, hash: 'sha256:45268c43ff12681f02ca54eee6ba08f96eb7aa48493cef44e88eaf0d10041994'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1591,4 +1591,7 @@ table_of_contents:
   label: No. 1613-D 䟦改鋟枯崖漫錄
   type: mulu
   level: 1
-hash: sha256:ee79510f83c8df7c131160358d84ef8f9a4f07c854cc7739d4dc4495b841c63e
+hash: sha256:4d48cb37b2e5edd7bfb31facb2481e16be2d76b65ecb9ad04c1fd5ac35670161
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
