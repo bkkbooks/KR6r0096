@@ -19,12 +19,12 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0096_000-X.yaml, hash: 'sha256:cfa545144cb3f72367e9b1508e427258df6f15760c72ff612a1ad3d4bc25365d'}
+  - {seq: 0, filename: KR6r0096_000-X.yaml, hash: 'sha256:412e29904f312020b80319b3f62c288bb05b835ae2f5448539c0c3a73d4c6d59'}
   - {seq: 1, filename: KR6r0096_001-X.yaml, hash: 'sha256:12e8b3a28f6a53817a8222ec2d2dfdb2829f9255cf593d01fac658c5429c5626'}
   - {seq: 2, filename: KR6r0096_002-X.yaml, hash: 'sha256:578cac2268327e6082ff1ca6b3c204c515b2a18e7b659826b64bbcebb580daa8'}
   - {seq: 3, filename: KR6r0096_003-X.yaml, hash: 'sha256:bf39418969c19c5314d8140c9a220e4c7dd90a0deb2f118b9373173adc879858'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0096_000-X.markers.yaml, hash: 'sha256:acaf0a6f1dab3bf96fda645c7b5fb6d11c062893c538fb19bef94d1d8d259a6d'}
+  - {seq: 0, role: markers, filename: assets/KR6r0096_000-X.markers.yaml, hash: 'sha256:13c998a7c4294a75218ccd6a1bae70a03181607b2626150bd0270273002adbf8'}
   - {seq: 1, role: markers, filename: assets/KR6r0096_001-X.markers.yaml, hash: 'sha256:799d14c40f3c6c3882a286b294b7ac3eeacbab8f9a5261ed6c37a6eb71c9eaf4'}
   - {seq: 2, role: markers, filename: assets/KR6r0096_002-X.markers.yaml, hash: 'sha256:1032473846a5f66ae847022f19f5ad928ae803bd201bdafcc6b3091bb92fb75c'}
   - {seq: 3, role: markers, filename: assets/KR6r0096_003-X.markers.yaml, hash: 'sha256:ba7dfb2ea3451d5c8d0eec36c70a1f202694a5c11642c578e4419fae8654486c'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0096_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1613-A 枯崖和尚漫錄序
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0096_X_000-mulu-2
     span:
-    - front
+    - body
     - 350
     - 350
   label: No. 1613-B
@@ -1589,4 +1589,4 @@ table_of_contents:
   label: No. 1613-D 䟦改鋟枯崖漫錄
   type: mulu
   level: 1
-hash: sha256:44cb347eaf1c564ecc58b7221297ff0d273045303b62f96b71ef9eabf2e64bc9
+hash: sha256:0955d02fb22473f8e39bfa918e1c159184adaf551f64c5c216b3af133a02aab0

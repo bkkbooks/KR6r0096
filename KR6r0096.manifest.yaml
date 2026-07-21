@@ -21,12 +21,12 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0096_000.yaml, hash: 'sha256:3373a47692ff414392e89f6e0d12253afee0e2732c9059fdb65b0c4906df7ed5'}
+  - {seq: 0, filename: KR6r0096_000.yaml, hash: 'sha256:ddb05c1ce83dc4b7f10feb1f2d390e360000ba4c25203581aa9a3506370dd97a'}
   - {seq: 1, filename: KR6r0096_001.yaml, hash: 'sha256:dc4feaaef885885768d55534984c8cd012e9a2b64e3265fc8b691a778e7112f3'}
   - {seq: 2, filename: KR6r0096_002.yaml, hash: 'sha256:cb261da9a8f395494b9cce2e78a1136f41bf5c20800b6b252a53f3de756dc26b'}
   - {seq: 3, filename: KR6r0096_003.yaml, hash: 'sha256:0d94c6e1b0118c3da2d6e90668d84447affd6cdfb8202a34e29f12d392cedfb1'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0096_000.markers.yaml, hash: 'sha256:9291872989c64a9a71df89f02c6a9cae30e5e496ac24026711267b98c7d6dcb7'}
+  - {seq: 0, role: markers, filename: assets/KR6r0096_000.markers.yaml, hash: 'sha256:7688c5e5cacd5cf3e5e5e84921b2416a3251826f12b57345d61d3e57a03fcbc5'}
   - {seq: 1, role: markers, filename: assets/KR6r0096_001.markers.yaml, hash: 'sha256:3b90a879f44537bba7ecaf1faa4d6ce9a0c894c1b14fc1082095c2566fc7fd94'}
   - {seq: 2, role: markers, filename: assets/KR6r0096_002.markers.yaml, hash: 'sha256:8daa7a7e08712843762c2ff876e9a39c3f912450838fbe3d67cd9ed67c1878a9'}
   - {seq: 3, role: markers, filename: assets/KR6r0096_003.markers.yaml, hash: 'sha256:45268c43ff12681f02ca54eee6ba08f96eb7aa48493cef44e88eaf0d10041994'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0096_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1613-A 枯崖和尚漫錄序
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0096_X_000-mulu-2
     span:
-    - front
+    - body
     - 350
     - 350
   label: No. 1613-B
@@ -1591,7 +1591,7 @@ table_of_contents:
   label: No. 1613-D 䟦改鋟枯崖漫錄
   type: mulu
   level: 1
-hash: sha256:4d48cb37b2e5edd7bfb31facb2481e16be2d76b65ecb9ad04c1fd5ac35670161
+hash: sha256:f6054e80c5e13a848750985de36b5587c72c4aebbc6088139a58cfbfccc8e81b
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
